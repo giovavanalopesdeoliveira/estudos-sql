@@ -53,3 +53,11 @@ Exercícios – consultas simples
 
 	select  'nome:' || nome || 'logradouro:' ||logradouro ||'numero:' || numero ||'complemento:' ||complemento ||'bairro:' ||bairro ||'municipio:' ||municipio 
 ||'uf:' ||uf from clientes_limpo; 
+
+/*
+  LISTA DE COMANDOS UTILIZADOS:
+  - SELECT: Seleciona as colunas que queremos ver.
+  - FROM: Indica a tabela de onde vêm os dados.
+  - WHERE: Filtra as linhas conforme uma condição.
+  - LIKE: Busca padrões de texto (como buscar uma letra específica).
+*/
